@@ -1,3 +1,7 @@
 # javascript
 
-javascript learn and test   
+javascript learn and test
+
+## my test 
+
+how are you
